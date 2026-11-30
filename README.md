@@ -25,6 +25,4 @@ UnityとGoで制作した、オンライン通信の技術デモです。
 - PostgreSQL / Docker Compose
 - k6
 
-ランキングAPIは `server/main.go`、現在のMMOサーバーは `server/mmo/` にあります。
-部屋機能の操作と通信仕様は [部屋機能の説明](server/mmo/ROOMS.md) を参照してください。
-負荷試験の条件と結果は [負荷試験の説明](server/loadtest/README.md) を参照してください。
+
